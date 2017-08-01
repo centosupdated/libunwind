@@ -1,9 +1,8 @@
-From 523a2457fb0206a5a1cfd4259512b3fc8bbe8905 Mon Sep 17 00:00:00 2001
+From 67d113a76162e85c3ee75d76219a66359656087d Mon Sep 17 00:00:00 2001
 From: Paolo Bonzini <pbonzini@redhat.com>
 Date: Thu, 18 Jun 2015 11:42:44 +0200
-Subject: [PATCH 1/2] Fix rpmdiff failure
+Subject: Fix rpmdiff failure
 
-Message-id: <1434620565-7304-1-git-send-email-pbonzini@redhat.com>
 Patchwork-id: 66323
 O-Subject: [RHEL7.2 PATCH libunwind] Fix rpmdiff failure
 Bugzilla: 1229359
@@ -22,7 +21,7 @@ statement.
  1 file changed, 6 insertions(+), 7 deletions(-)
 
 diff --git a/include/libunwind.h.in b/include/libunwind.h.in
-index 64b1457..58b7934 100644
+index 7a56168..aad564c 100644
 --- a/include/libunwind.h.in
 +++ b/include/libunwind.h.in
 @@ -1,7 +1,11 @@
@@ -38,7 +37,7 @@ index 64b1457..58b7934 100644
  
  #if defined __aarch64__
  #include "libunwind-aarch64.h"
-@@ -26,9 +30,4 @@
+@@ -28,9 +32,4 @@
  #else
  # error "Unsupported arch"
  #endif
@@ -50,5 +49,5 @@ index 64b1457..58b7934 100644
 -#endif /* UNW_REMOTE_ONLY */
 +#endif /* LIBUNWIND_INCLUDE_H */
 -- 
-2.4.3
+1.8.3.1
 
